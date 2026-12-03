@@ -7,6 +7,16 @@ A Python script using **OpenCV** that captures real-time video from a webcam or 
 - **Configurable Video Source:** Supports a camera index (`0` by default) or a video file path via `VIDEO_SOURCE`.
 - **Safe Cleanup:** Checks stream readiness and frame reads, and releases the camera and OpenCV windows when pressing `e` or reaching the end of a file.
 
+## Result
+
+<div align="center">
+<img src="Result/input.jpg" width="150">
+<img src="Result/input_l.png" width="150">
+<img src="Result/input_luv.png" width="150">
+<img src="Result/input_u.png" width="150">
+<img src="Result/input_v.png" width="150">
+</div>
+
 ## Prerequisites
 - **Python 3.8+**
 - **OpenCV (`opencv-python`)**:
